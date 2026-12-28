@@ -34,6 +34,7 @@ print("Total cost of shirts: ", total_shirt)
 print("Total cost of socks: ", total_socks)
 print("Grand Total: ", grand_total)
 print("===============================================================")
+
 # Task: 2 - Monthly Salary Calculator
 # An employee earn Rs.25000 per month and recievs a monthly increment of Rs.3000.
 # Calculate:
@@ -53,6 +54,7 @@ print("Annual salary before increment: ", annual_salary_before_increment)
 print("New monthly salary: ", new_monthly_salary)
 print("Annual salary after increment: ", annual_salary_after_increment)
 print("===============================================================")
+
 # Task 3: Resturant Bill Spliting
 # Four friends visit a restaurant.
 # Restaurant bill = Rs. 2400
@@ -65,6 +67,7 @@ bill_spliting = bill // friends
 
 print("Amount of each friend must pay: Rs.",bill_spliting)
 print("===============================================================")
+
 # Task 4: Electricity Bill Calculator.
 # An electricity connection consumes 250 units.
 # Electricity Rates:
@@ -348,3 +351,63 @@ print(f"6. Total Deductions: Rs.{total_deductions}")
 print(f"7. Final Take-Home Salary: Rs.{final_salary}")
 print("===============================================================")
 
+# Task 15 – Shopping Discount + GST + Final Billing
+
+# You purchase a laptop from a store.
+# - Laptop price: ₹50,000
+# - Discount: 10%
+# - GST: 18% (calculated on the discounted price)
+# Your task: Write a Python program to calculate:
+# 1. Discount amount.
+# 2. Price after discount.
+# 3. GST amount.
+# 4. Final bill amount.
+
+laptop_price = 50000
+discount = 10 
+gst = 18
+
+discount_amount = laptop_price * discount / 100
+discounted_price = laptop_price - discount_amount
+gst_amount = discounted_price * gst / 100
+price_after_gst = discounted_price + gst_amount
+
+print(f"Original Price:{laptop_price}")
+print(f"Discount Amount:{discount_amount}")
+print(f"Price After Discount:{discounted_price}")
+print(f"GST Amount:{gst_amount}")
+print(f"Final Price:{price_after_gst}")
+print(f"==================================================================")
+
+# Task 16 – Electricity Bill Calculator
+# Scenario: An electricity company charges customers based on units consumed.
+# Electricity units	Rate per unit
+# First 100 units	₹3
+# Next 100 units (101–200)	₹5
+# Above 200 units	₹8
+# Suppose a customer consumes 250 units.
+# Your task
+# Calculate:
+# 1. Cost of first 100 units.
+# 2. Cost of next 100 units.
+# 3. Cost of remaining 50 units.
+# 4. Total electricity bill.
+
+total_units = 250
+first_100_units = 3
+next_100_units = 5
+above_200_units = 8
+
+cost_of_first_100_units = 100 * first_100_units
+cost_of_next_100_units = 100 * next_100_units
+cost_of_remaining_50_units = (total_units - 200) * above_200_units
+total_electricity_bill = (
+    cost_of_first_100_units + cost_of_next_100_units + cost_of_remaining_50_units
+)
+
+print(f"Total Units Consumed:{total_units}")
+print(f"Cost Of First 100 Units:{cost_of_first_100_units}")
+print(f"Cost Of Next 100 Units:{cost_of_next_100_units}")
+print(f"Cost Of Remaining 50 Units:{cost_of_remaining_50_units}")
+print(f"Total Electricity Bill:{total_electricity_bill}")
+print(f"===============================================================")
