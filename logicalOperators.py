@@ -127,7 +127,9 @@ minimum_credit_score = 700
 
 approved_guarantor = True
 
-salary_and_credit_score_eligibility = (monthly_salary >= minimum_salary) and (credit_score >= minimum_credit_score)
+salary_and_credit_score_eligibility = (monthly_salary >= minimum_salary) and (
+    credit_score >= minimum_credit_score
+)
 
 loan_eligibility = salary_and_credit_score_eligibility or approved_guarantor
 
@@ -181,13 +183,17 @@ minimum_performance = 80
 
 management_approval = True
 
-attendance_and_performance_eligibility = (attendance_percentage >= minimum_attendance) and (performance_score >= minimum_performance)
+attendance_and_performance_eligibility = (
+    attendance_percentage >= minimum_attendance
+) and (performance_score >= minimum_performance)
 
 final_bonus_eligibility = attendance_and_performance_eligibility or management_approval
 checking_management_approval = not management_approval
 
 
-print(f"1.Is employee eligible forn bonus? {final_bonus_eligibility}\n2.Is management approval not granted? {checking_management_approval}")
+print(
+    f"1.Is employee eligible forn bonus? {final_bonus_eligibility}\n 2.Is management approval not granted? {checking_management_approval}"
+)
 print(f"============================================================================")
 
 # Task 38 – Employee Promotion Eligibility
@@ -214,9 +220,11 @@ management_approval = True
 
 promotion_eligibile = (
     (
-        (experience_years >= minimum_experience) and (performance_score >= minimum_performance)
-    )or management_approval 
-    )and employee_active
+        (experience_years >= minimum_experience)
+        and (performance_score >= minimum_performance)
+    )
+    or management_approval
+) and employee_active
 
 print(f"Is employee eligible for promotion?{promotion_eligibile}")
 print(f"============================================================================")
